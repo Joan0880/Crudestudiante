@@ -1,0 +1,10 @@
+namespace Crudestudiante.DTOs;
+
+public class EstudianteCreateDto
+{
+    public string Nombre { get; set; } = string.Empty;
+    public string Apellido { get; set; } = string.Empty;
+    public DateTime FechaNacimiento { get; set; }
+    public string Direccion { get; set; } = string.Empty;
+    public string Curso { get; set; } = string.Empty;
+}
